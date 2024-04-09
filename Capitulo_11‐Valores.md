@@ -1,9 +1,9 @@
-# Resumen:
+# RESUMEN DE CONTENIDOS
 
 La cultura de una empresa puede influir en el éxito de la implementación de la agilidad. Aquellas con valores industriales basados en procesos pueden tener resultados modestos en comparación con aquellas que valoran la asertividad, el talento, la claridad, la confianza, una estructura desjerarquizada y un propósito común. Además, el apoyo directivo es crucial. Para los roles de scrum master, es importante conocer los principios asociados con los roles, artefactos y eventos de Scrum, así como prácticas adicionales. Se recomienda un manual complementario para un estudio más profundo.
 Cultura empresarial: Se refiere al conjunto de valores, creencias, normas y comportamientos compartidos dentro de una organización. La cultura empresarial influye en cómo se hacen las cosas en la empresa y en cómo interactúan los miembros del equipo.
 
-# Glosario de términos:
+# GLOSARIO DE TERMINOS
 
 Agilidad: En el contexto empresarial, la agilidad se refiere a la capacidad de una organización para adaptarse y responder rápidamente a los cambios en el entorno, manteniendo al mismo tiempo la calidad y la eficiencia.
 
@@ -27,8 +27,8 @@ Eventos de Scrum: Reuniones periódicas y eventos específicos dentro del marco 
 
 Prácticas ágiles complementarias: Técnicas o métodos adicionales que pueden utilizarse junto con Scrum para mejorar la agilidad y el rendimiento del equipo, como Kanban, Extreme Programming (XP) o Lean.
 
-# Diagrama conceptual
-# Preguntas de comprensión
+# DIAGRAMA CONCEPTUAL
+# PREGUNTAS DE COMPRENSIÓN
 
 Pregunta: ¿Cuál es la importancia de la cultura empresarial en relación con la agilidad?
 
@@ -42,8 +42,7 @@ Pregunta: ¿Qué se entiende por "valoración del talento" en el contexto de la 
 
 Respuesta: "Valoración del talento" implica reconocer y apreciar las habilidades, conocimientos y contribuciones individuales de los miembros del equipo dentro de la organización. Es importante para promover un ambiente de trabajo en el que se fomente el desarrollo personal y se reconozca el valor de cada persona en el equipo.
 
-# Enlaces de interés
-
+# ENLACES DE INTERÉS
 
 
 

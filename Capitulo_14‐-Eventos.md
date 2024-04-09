@@ -1,8 +1,9 @@
-#RESUMEN
+# RESUMEN
+
 Scrum es un enfoque ágil que se centra en la entrega continua de valor a través de iteraciones cortas y regulares. Se enfoca en la mejora continua, con hitos para reflexionar sobre la calidad del producto y los procesos de trabajo. Cada sprint es una unidad de tiempo donde se desarrolla un incremento del producto. La operativa visible permite identificar obstáculos y sincronizar el trabajo. Las reuniones clave incluyen la planificación del sprint, el Scrum diario, la revisión del sprint y la retrospectiva del sprint, todas destinadas a garantizar la transparencia, la colaboración y la adaptación constante para mejorar el producto y los métodos de trabajo.
 
 
-#GLOSARIO DE TÉRMINOS
+# GLOSARIO DE TÉRMINOS
 
 **Scrum:** Un enfoque ágil de gestión de proyectos que enfatiza la entrega continua de valor a través de iteraciones cortas llamadas "sprints".
 

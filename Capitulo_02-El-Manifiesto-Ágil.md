@@ -4,7 +4,7 @@ El Manifiesto Ágil, redactado en febrero de 2001 por 17 profesionales del softw
 
 # GLOSARIO DE TÉRMINOS
 
-**Manifiesto Ágil: **Declaración que establece los valores fundamentales y principios de los métodos ágiles de desarrollo de software.
+**Manifiesto Ágil:** Declaración que establece los valores fundamentales y principios de los métodos ágiles de desarrollo de software.
 
 **Procesos ágiles:** Métodos de desarrollo de software caracterizados por su adaptabilidad, colaboración y respuesta al cambio.
 

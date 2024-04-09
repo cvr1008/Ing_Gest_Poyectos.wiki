@@ -1,8 +1,9 @@
-# Resumen:
+
+# RESUMEN
 
 Los principios fundamentales de la agilidad en el trabajo se centran en la entrega continua de valor al cliente, la mejora constante, el desarrollo iterativo e incremental, un ritmo de trabajo sostenible, la atención a la excelencia, la visibilidad operativa, la cadencia y sincronización global, y la priorización de las personas sobre los procesos. Estos principios promueven una cultura de colaboración, adaptabilidad y enfoque en el cliente para lograr resultados exitosos en entornos de trabajo ágiles.
 
-# Glosario de términos:
+# GLOSARIO DE TÉRMINOS
 
 Entrega de valor: La entrega temprana y continua de resultados significativos al cliente.
 
@@ -20,8 +21,9 @@ Cadencia y sincronización global: Coordinación de actividades y fechas entre e
 
 Personas sobre procesos: Reconocimiento de que el conocimiento y la colaboración del equipo son fundamentales para la calidad del producto.
 
-# Diagrama Conceptual
-# Preguntas de comprensión
+# DIAGRAMA CONCEPTUAL
+
+# PREGUNTAS DE COMPRENSIÓN
 
 Pregunta: ¿Cuál es el objetivo principal de la entrega de valor en la agilidad?
 
@@ -39,8 +41,7 @@ Pregunta: ¿Qué implica el principio de "personas sobre procesos" en la agilida
 
 Respuesta: El principio de "personas sobre procesos" implica que la inteligencia colectiva del equipo y su conocimiento tácito son responsables directos de la calidad del producto, destacando la importancia de la colaboración y el trabajo en equipo sobre los procedimientos y procesos estrictos.
 
-# Enlaces de interés
-
+# ENLACES DE INTERÉS
 
 
 

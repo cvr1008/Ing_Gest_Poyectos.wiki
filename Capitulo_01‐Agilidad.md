@@ -26,5 +26,16 @@ La gestión ágil surge como una alternativa a la gestión predictiva, destacand
 # DIAGRAMA CONCEPTUAL
 
 # PREGUNTAS DE COMPRENSIÓN
+¿Cuál es la principal diferencia entre la gestión ágil y la gestión predictiva según el texto?
+
+La principal diferencia es que la gestión ágil se adapta a cambios constantes y entrega resultados rápidamente, mientras que la gestión predictiva se centra en la planificación, presupuestos y plazos preestablecidos.
+
+¿Por qué se cuestiona la aplicabilidad de la gestión predictiva en industrias del conocimiento como el desarrollo de software?
+
+Se cuestiona porque en estas industrias, los productos pueden ser abstractos y sujetos a cambios rápidos, lo que dificulta cumplir con plazos y presupuestos preestablecidos. Además, el enfoque de la gestión predictiva no se adapta bien a entornos de constante evolución y demanda de innovación.
+
+¿Cuál es el origen de la ingeniería del software según el texto?
+
+La ingeniería del software surge como respuesta a la "crisis del software" en 1968, cuando la organización OTAN reconoció la necesidad de aplicar un enfoque sistemático y cuantificable al desarrollo, operación y mantenimiento de sistemas informáticos.
 
 # ENLACES DE INTERÉS

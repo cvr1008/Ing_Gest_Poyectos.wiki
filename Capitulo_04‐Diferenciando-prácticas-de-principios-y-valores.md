@@ -1,4 +1,4 @@
-#Resumen
+# RESUMEN DE CONTENIDOS
 
 Al comenzar a trabajar con Scrum o cualquier otra herramienta, es común adoptar el marco estándar siguiendo roles, artefactos y eventos establecidos. Sin embargo, es esencial comprender que centrarse únicamente en el proceso puede llevar a una práctica más cercana a la ingeniería concurrente que a la agilidad genuina.
 
@@ -10,3 +10,15 @@ Scrum utiliza tácticas empíricas como la revisión de iteraciones, el desarrol
 
 #Preguntas de comprensión
 #Glosario de conceptos
+
+
+# GLOSARIO DE TÉRMINOS
+
+
+# DIAGRAMA CONCEPTUAL
+
+
+# PREGUNTAS DE COMPRENSIÓN
+
+
+# ENLACES DE INTERÉS

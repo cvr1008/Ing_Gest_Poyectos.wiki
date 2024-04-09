@@ -4,14 +4,23 @@ La gestión ágil surge como una alternativa a la gestión predictiva, destacand
 # GLOSARIO DE TÉRMINOS
 
 **Gestión ágil:** Método de gestión de proyectos que se adapta a cambios constantes y entrega resultados rápidamente, contrastando con la gestión predictiva.
+
 **Gestión predictiva:** Enfoque de gestión de proyectos centrado en la planificación, presupuestos y plazos preestablecidos.
+
 **Modelo de gestión:** Marco conceptual que guía la organización y ejecución de proyectos.
+
 **Mínimo viable:** Producto con las características mínimas necesarias para ser lanzado al mercado y obtener retroalimentación del cliente.
+
 **Crisis del software: **Período histórico caracterizado por problemas y desafíos en el desarrollo de software.
+
 **Ingeniería del software:** Disciplina científica relacionada con el desarrollo, operación y mantenimiento de sistemas informáticos.
+
 **Marco ágil: **Conjunto de prácticas y principios utilizados para gestionar proyectos de forma ágil.
+
 **Modelo de procesos:** Estructura o método utilizado para gestionar y ejecutar actividades relacionadas con un proyecto o proceso.
+
 **Entorno de trabajo: **Contexto laboral en el que se desarrollan actividades y proyectos.
+
 **Desarrollo de software:** Proceso de creación, diseño y programación de aplicaciones informáticas.
 
 # DIAGRAMA CONCEPTUAL

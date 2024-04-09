@@ -30,6 +30,7 @@ En este apartado se presentan los conceptos fundamentales de medición y estimac
 -Retrospectiva del sprint: Reunión al final del sprint para reflexionar sobre la forma de trabajo y planificar mejoras.
 
 -Propietario del producto: Persona responsable de maximizar el valor del producto y gestionar la lista de prioridades.
+# Diagrama conceptual
 # Preguntas de comprension
 -¿Por qué se enfatiza en Scrum la importancia de medir el trabajo restante en lugar del trabajo ya realizado?
 

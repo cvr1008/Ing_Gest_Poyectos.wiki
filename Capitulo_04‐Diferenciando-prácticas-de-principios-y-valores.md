@@ -8,9 +8,6 @@ El ciclo estándar de Scrum incluye roles como Desarrollador, Propietario del Pr
 
 Scrum utiliza tácticas empíricas como la revisión de iteraciones, el desarrollo incremental, el solapamiento de fases, la autogestión y la colaboración para gestionar de manera efectiva la evolución del proyecto. Estas tácticas permiten una mayor flexibilidad, rapidez en la toma de decisiones y mejora continua del producto.
 
-#Preguntas de comprensión
-#Glosario de conceptos
-
 
 # GLOSARIO DE TÉRMINOS
 

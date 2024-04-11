@@ -4,7 +4,7 @@ En este capítulo se diferencia entre estar comprometido e implicado en un proye
 # GLOSARIO DE TÉRMINOS 
 **Comprometidos:** Aquellas personas que están directamente involucradas en la construcción del producto o desarrollo del servicio, asumiendo responsabilidad y participación activa en el proyecto.
 
-**Implicados: ** Otras partes interesadas en el proyecto que pueden no estar directamente involucradas en la construcción del producto o desarrollo del servicio, pero que tienen interés en su éxito.
+**Implicados:** Otras partes interesadas en el proyecto que pueden no estar directamente involucradas en la construcción del producto o desarrollo del servicio, pero que tienen interés en su éxito.
 
 **Scrum:** Un marco de trabajo ágil utilizado para gestionar proyectos complejos de forma incremental, con enfoque en la colaboración, la adaptabilidad y la entrega continua de valor.
 

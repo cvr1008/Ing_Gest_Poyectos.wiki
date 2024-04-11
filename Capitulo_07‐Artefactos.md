@@ -8,16 +8,27 @@ La Pila del Producto, en constante evolución, se origina en una visión inicial
 El Incremento representa la funcionalidad producida en un sprint y está lista para su entrega al cliente, cumpliendo con los estándares de calidad definidos por el equipo.
 
 Estos artefactos sirven como herramientas fundamentales para la planificación, seguimiento y entrega de valor en un proyecto Scrum, facilitando la comunicación y colaboración entre los miembros del equipo y asegurando un enfoque iterativo e incremental en el desarrollo del producto.
+
 # GLOSARIO DE TÉRMINOS
-* Pila del Producto: Lista priorizada de requisitos desde la perspectiva del cliente.
-* Pila del Sprint: Lista de tareas necesarias para completar las historias de usuario durante un sprint.
-* Incremento: Parte del producto producida al final de cada sprint y lista para ser entregada al cliente.
-* Gráfico de avance (burn down chart): Representación visual del trabajo pendiente durante un sprint.
-* Gráfico de producto (burn up chart): Muestra el progreso acumulado del trabajo completado durante el proyecto.
-* Definition of Ready (DoR): Criterios que una historia de usuario debe cumplir antes de ser considerada para su inclusión en un sprint.
-* Definition of Done (DoD): Criterios que una tarea o historia de usuario debe cumplir para ser considerada terminada.
-* Tareas: Actividades individuales necesarias para completar una historia de usuario durante un sprint.
-* Reunión de planificación del sprint: Evento en el que el equipo selecciona las historias de usuario y define las tareas para el próximo sprint.
+
+**Pila del Producto:** Lista priorizada de requisitos desde la perspectiva del cliente.
+
+**Pila del Sprint:** Lista de tareas necesarias para completar las historias de usuario durante un sprint.
+
+**Incremento:** Parte del producto producida al final de cada sprint y lista para ser entregada al cliente.
+
+**Gráfico de avance (burn down chart):** Representación visual del trabajo pendiente durante un sprint.
+
+**Gráfico de producto (burn up chart):** Muestra el progreso acumulado del trabajo completado durante el proyecto.
+
+**Definition of Ready (DoR):** Criterios que una historia de usuario debe cumplir antes de ser considerada para su inclusión en un sprint.
+
+**Definition of Done (DoD):** Criterios que una tarea o historia de usuario debe cumplir para ser considerada terminada.
+
+**Tareas:** Actividades individuales necesarias para completar una historia de usuario durante un sprint.
+
+**Reunión de planificación del sprint:** Evento en el que el equipo selecciona las historias de usuario y define las tareas para el próximo sprint.
+
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
 **¿Cuáles son los tres artefactos clave destacados en el capítulo sobre Scrum?**

@@ -28,19 +28,19 @@ El Manifiesto Ágil, redactado en febrero de 2001 por 17 profesionales del softw
 
 # PREGUNTAS DE COMPRENSIÓN
 
-¿Cuáles son los valores fundamentales del Manifiesto Ágil?
+**¿Cuáles son los valores fundamentales del Manifiesto Ágil?**
 
 Los valores fundamentales del Manifiesto Ágil son: Individuos e interacción sobre procesos y herramientas, Software que funciona sobre documentación exhaustiva, Colaboración con el cliente sobre negociación contractual, y d) Respuesta al cambio sobre seguimiento de un plan.
 
-¿Cuál es la importancia de la reunión retrospectiva en el enfoque ágil?
+**¿Cuál es la importancia de la reunión retrospectiva en el enfoque ágil?**
 
 La reunión retrospectiva es importante en el enfoque ágil porque permite al equipo reflexionar sobre su desempeño pasado, identificar áreas de mejora y planificar acciones para el futuro, fomentando así la mejora continua del proceso.
 
-¿Qué implica el término "Desarrollo incremental" en el contexto ágil?
+**¿Qué implica el término "Desarrollo incremental" en el contexto ágil?**
 
 El desarrollo incremental implica construir el producto en pequeñas partes funcionales de manera iterativa, es decir, dividir el trabajo en entregas incrementales y frecuentes, lo que permite obtener retroalimentación temprana y ajustar el producto en cada iteración.
 
-¿Por qué se enfatiza la colaboración con el cliente sobre la negociación contractual en el Manifiesto Ágil?
+**¿Por qué se enfatiza la colaboración con el cliente sobre la negociación contractual en el Manifiesto Ágil?**
 
 Se enfatiza la colaboración con el cliente sobre la negociación contractual porque el objetivo principal del enfoque ágil es satisfacer las necesidades cambiantes del cliente a través de la entrega temprana y continua de software de valor. La colaboración directa con el cliente permite una comunicación más efectiva y una comprensión más clara de sus necesidades en comparación con la negociación contractual tradicional.
 

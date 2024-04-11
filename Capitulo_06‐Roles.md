@@ -35,14 +35,18 @@ En resumen, estos tres roles son fundamentales para el funcionamiento efectivo d
 
 # PREGUNTAS DE COMPRENSIÓN
 **¿Cuál es la responsabilidad principal del Propietario del Producto en Scrum?**
+
 El Propietario del Producto es responsable de tomar decisiones del cliente y garantizar el valor del producto.
 
 **¿Qué diferencia a un "grupo de trabajo" de un "equipo" según lo descrito en el capítulo?**
+
 En un "grupo de trabajo", las personas tienen tareas específicas asignadas y siguen un proceso de ejecución, mientras que en un "equipo" hay colaboración, un propósito común y autogestión para alcanzar los objetivos del cliente.
 
 **¿Qué responsabilidades tiene un Desarrollador en un equipo Scrum?**
+
 Los Desarrolladores son responsables de realizar el incremento del producto en cada Sprint, trabajar de forma colaborativa y autogestionada, y compartir responsabilidades y objetivos comunes.
 
 **¿Cuál es el papel del Scrum Master en un equipo Scrum?**
+
 El Scrum Master es responsable de garantizar el cumplimiento de las reglas de Scrum, facilitar el proceso ágil, asesorar y formar al Propietario del Producto y a los Desarrolladores, y mejorar continuamente las prácticas ágiles de la organización.
 # ENLACES DE INTERÉS

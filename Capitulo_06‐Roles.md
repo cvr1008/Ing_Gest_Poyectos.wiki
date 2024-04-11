@@ -31,6 +31,7 @@ En resumen, estos tres roles son fundamentales para el funcionamiento efectivo d
 **Artefactos de Scrum:** Elementos tangibles que se crean o actualizan durante el trabajo en Scrum, como la Pila del Producto y el Incremento.
 
 # DIAGRAMA CONCEPTUAL
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162354668/63faf8ba-c077-4e5a-b994-0beb99146135)
 
 # PREGUNTAS DE COMPRENSIÓN
 **¿Cuál es la responsabilidad principal del Propietario del Producto en Scrum?**

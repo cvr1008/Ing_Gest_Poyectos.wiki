@@ -25,7 +25,7 @@ Scrum, un marco de trabajo ágil para el desarrollo de productos, se basa en una
 
 **Velocidad del sprint:** Medida del trabajo completado por el equipo en un sprint, utilizada para planificar futuras iteraciones.
 
-**Pila del producto: **Lista de funcionalidades, mejoras y correcciones pendientes que se desean implementar en el producto.
+**Pila del producto:** Lista de funcionalidades, mejoras y correcciones pendientes que se desean implementar en el producto.
 
 **Pila del sprint:** Conjunto de tareas seleccionadas de la pila del producto para ser completadas durante un sprint específico.
 

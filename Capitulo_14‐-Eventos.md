@@ -28,6 +28,8 @@ Scrum es un enfoque ágil que se centra en la entrega continua de valor a travé
 
 # DIAGRAMA CONCEPTUAL
 
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162353881/cebad664-e6a5-40b0-bafe-e18eb6bbea00)
+
 # PREGUNTAS DE COMPRENSIÓN
 
 ¿Cuál es el propósito de la reunión de planificación del sprint en Scrum?

@@ -12,7 +12,7 @@ Scrum utiliza tácticas empíricas como la revisión de iteraciones, el desarrol
 # GLOSARIO DE TÉRMINOS
 **Solapamiento de fases:** Práctica en Scrum que implica depurar el diseño y la arquitectura durante la construcción del proyecto, en lugar de cerrar estas etapas en una primera fase. Permite que las diferentes fases del proyecto avancen de manera simultánea en lugar de forma secuencial, como en el desarrollo en cascada.
 
-**Desarrollo en Cascada: Un enfoque de desarrollo de proyectos en el que las fases del trabajo se realizan de forma secuencial, una tras otra, sin superposición.**
+**Desarrollo en Cascada:** Un enfoque de desarrollo de proyectos en el que las fases del trabajo se realizan de forma secuencial, una tras otra, sin superposición.
 
 **Ingeniería Concurrente:** Un enfoque de gestión de proyectos que se centra en superponer las diferentes fases del trabajo para mejorar la eficiencia y reducir los tiempos de desarrollo.
 

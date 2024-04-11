@@ -25,9 +25,9 @@ Los principios fundamentales de la agilidad en el trabajo se centran en la entre
 
 # PREGUNTAS DE COMPRENSIÓN
 
-Pregunta: ¿Cuál es el objetivo principal de la entrega de valor en la agilidad?
+**¿Cuál es el objetivo principal de la entrega de valor en la agilidad?**
 
-Respuesta: El objetivo principal de la entrega de valor en la agilidad es proporcionar continuamente resultados significativos y útiles al cliente, colaborando estrechamente con el equipo y compartiendo su visión.
+El objetivo principal de la entrega de valor en la agilidad es proporcionar continuamente resultados significativos y útiles al cliente, colaborando estrechamente con el equipo y compartiendo su visión.
 
 **¿Cómo se diferencia el desarrollo iterativo e incremental de un enfoque basado en un plan detallado y completo?**
 

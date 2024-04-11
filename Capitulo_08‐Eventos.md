@@ -3,33 +3,33 @@ Scrum, un marco de trabajo ágil para el desarrollo de productos, se basa en una
 # Glosario de terminos
 -Scrum: Marco de trabajo ágil para el desarrollo de productos.ç
 
--Sprint: Iteración fija de trabajo con un objetivo concreto dentro del proyecto.
+**Sprint:** Iteración fija de trabajo con un objetivo concreto dentro del proyecto.
 
--Reunión de planificación del sprint: Encuentro al inicio de cada sprint para determinar objetivos y tareas.
+**Reunión de planificación del sprint:** Encuentro al inicio de cada sprint para determinar objetivos y tareas.
 
--Scrum diario: Reunión diaria breve para sincronizar el trabajo y detectar impedimentos.
+**Scrum diario:** Reunión diaria breve para sincronizar el trabajo y detectar impedimentos.
 
--Revisión del sprint: Análisis e inspección del incremento desarrollado al finalizar el sprint.
+**Revisión del sprint:** Análisis e inspección del incremento desarrollado al finalizar el sprint.
 
--Retrospectiva del sprint: Reunión al finalizar el sprint para reflexionar sobre la forma de trabajo y planificar mejoras.
+**Retrospectiva del sprint:** Reunión al finalizar el sprint para reflexionar sobre la forma de trabajo y planificar mejoras.
 
--Propietario del producto: Persona responsable de maximizar el valor del producto y gestionar la lista de prioridades.
+**Propietario del producto:** Persona responsable de maximizar el valor del producto y gestionar la lista de prioridades.
 
--Desarrolladores: Miembros del equipo encargados de llevar a cabo las tareas definidas en el sprint.
+**Desarrolladores:** Miembros del equipo encargados de llevar a cabo las tareas definidas en el sprint.
 
--Scrum Master: Facilitador del equipo Scrum, encargado de garantizar que se sigan los principios y prácticas de Scrum.
+**Scrum Master: **Facilitador del equipo Scrum, encargado de garantizar que se sigan los principios y prácticas de Scrum.
 
--Incremento: Producto funcional y útil desarrollado al final de cada sprint.
+**Incremento:** Producto funcional y útil desarrollado al final de cada sprint.
 
--Definición de hecho: Criterios que determinan que el incremento del sprint está terminado y es de calidad.
+**Definición de hecho:** Criterios que determinan que el incremento del sprint está terminado y es de calidad.
 
--Velocidad del sprint: Medida del trabajo completado por el equipo en un sprint, utilizada para planificar futuras iteraciones.
+**Velocidad del sprint:** Medida del trabajo completado por el equipo en un sprint, utilizada para planificar futuras iteraciones.
 
--Pila del producto: Lista de funcionalidades, mejoras y correcciones pendientes que se desean implementar en el producto.
+**Pila del producto: **Lista de funcionalidades, mejoras y correcciones pendientes que se desean implementar en el producto.
 
--Pila del sprint: Conjunto de tareas seleccionadas de la pila del producto para ser completadas durante un sprint específico.
+**Pila del sprint:** Conjunto de tareas seleccionadas de la pila del producto para ser completadas durante un sprint específico.
 
--Tablero Kanban: Herramienta visual utilizada para gestionar y visualizar el flujo de trabajo en Scrum, mostrando las tareas en diferentes columnas según su estado.
+**Tablero Kanban:** Herramienta visual utilizada para gestionar y visualizar el flujo de trabajo en Scrum, mostrando las tareas en diferentes columnas según su estado.
 
 # Diagrama conceptual
 # Preguntas de comprension

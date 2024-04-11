@@ -35,13 +35,13 @@ El texto destaca la importancia de las personas en la implementación de los pri
 
 # PREGUNTAS DE COMPRENSIÓN
 
-Pregunta: ¿Qué importancia tienen las personas en la implementación de los principios ágiles según el texto?
+**¿Qué importancia tienen las personas en la implementación de los principios ágiles según el texto?**
 
-Respuesta: Las personas son fundamentales en la implementación de los principios ágiles, ya que incluso con prácticas ágiles eficaces, el compromiso y el talento de los individuos son esenciales para el éxito.
+Las personas son fundamentales en la implementación de los principios ágiles, ya que incluso con prácticas ágiles eficaces, el compromiso y el talento de los individuos son esenciales para el éxito.
 
-Pregunta: ¿Cuál es el rol del Scrum Master en un equipo Scrum y cuándo resulta especialmente importante según el texto?
+**¿Cuál es el rol del Scrum Master en un equipo Scrum y cuándo resulta especialmente importante según el texto?**
 
-Respuesta: El Scrum Master es responsable de garantizar que el marco Scrum funcione correctamente, moderando reuniones diarias y resolviendo impedimentos. Su papel es especialmente importante en equipos menos experimentados o en entornos con alta rotación de personal.
+El Scrum Master es responsable de garantizar que el marco Scrum funcione correctamente, moderando reuniones diarias y resolviendo impedimentos. Su papel es especialmente importante en equipos menos experimentados o en entornos con alta rotación de personal.
 
 
 # ENLACES DE INTERÉS

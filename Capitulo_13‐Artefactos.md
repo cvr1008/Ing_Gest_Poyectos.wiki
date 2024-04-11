@@ -37,7 +37,7 @@ La Pila del Producto prioriza las historias más valiosas para centrar los esfue
 
 La Pila del Sprint delimita el trabajo de cada iteración y proporciona visibilidad sobre el progreso del sprint, permitiendo al equipo conocer el estado del sprint con un simple vistazo y facilitando la comunicación interna.
 
-¿Por qué es importante la entrega continua de incrementos en el desarrollo ágil y cómo contribuye al ritmo de avance del equipo?
+**¿Por qué es importante la entrega continua de incrementos en el desarrollo ágil y cómo contribuye al ritmo de avance del equipo?**
 
 La entrega continua de incrementos permite verificar si se está generando valor al presentar partes del producto terminadas y listas para su uso al final de cada sprint, y marca el ritmo de avance del equipo al proporcionar un punto de referencia claro para medir el progreso.
 

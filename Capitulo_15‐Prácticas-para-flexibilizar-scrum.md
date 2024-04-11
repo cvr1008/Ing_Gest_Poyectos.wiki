@@ -2,25 +2,25 @@
 La comunidad profesional aporta diversas prácticas que ayudan a dar forma a las pilas de producto, historias de usuario y eventos en el marco Scrum. Algunas de estas prácticas incluyen el gráfico burn down, la estimación de póquer, la estimación sin puntos de historia, #NoEstimates, entre otras. Estas técnicas de gestión ágil pueden personalizarse para adaptarse a las necesidades específicas de cada proyecto o equipo
 
 # GLOSARIO DE TÉRMINOS
-Gráfico burn down: Herramienta de seguimiento que muestra el esfuerzo restante en un proyecto a lo largo del tiempo.
+**Gráfico burn down:** Herramienta de seguimiento que muestra el esfuerzo restante en un proyecto a lo largo del tiempo.
 
-Estimación de póquer: Método de planificación donde los miembros del equipo asignan valores de esfuerzo a las tareas utilizando cartas con valores de Fibonacci.
+**Estimación de póquer:** Método de planificación donde los miembros del equipo asignan valores de esfuerzo a las tareas utilizando cartas con valores de Fibonacci.
 
-Estimación sin puntos de historia: Alternativa a la estimación basada en puntos de historia que utiliza métodos como tallas de camiseta o el método Ricitos de Oro.
+**Estimación sin puntos de historia:** Alternativa a la estimación basada en puntos de historia que utiliza métodos como tallas de camiseta o el método Ricitos de Oro.
 
-#NoEstimates: Enfoque que renuncia por completo a las estimaciones en la gestión ágil.
+**#NoEstimates:** Enfoque que renuncia por completo a las estimaciones en la gestión ágil.
 
-Estimación en la pared: Técnica de estimación y priorización que utiliza notas adhesivas en una pared para representar las historias de usuario.
+**Estimación en la pared:** Técnica de estimación y priorización que utiliza notas adhesivas en una pared para representar las historias de usuario.
 
-Kanban: Método visual para gestionar un flujo continuo de trabajo sin dividirlo en sprints.
+**Kanban:** Método visual para gestionar un flujo continuo de trabajo sin dividirlo en sprints.
 
-Trabajo en pareja: Práctica donde dos personas trabajan en conjunto en una misma tarea.
+**Trabajo en pareja:** Práctica donde dos personas trabajan en conjunto en una misma tarea.
 
-Técnicas a prueba de errores: Métodos para prevenir la producción de errores durante el desarrollo, como el desarrollo guiado por pruebas (TDD).
+**Técnicas a prueba de errores:** Métodos para prevenir la producción de errores durante el desarrollo, como el desarrollo guiado por pruebas (TDD).
 
-Gráfico de producto: Herramienta utilizada por el propietario del producto para proyectar la evolución previsible de un proyecto en función del tiempo.
+**Gráfico de producto:** Herramienta utilizada por el propietario del producto para proyectar la evolución previsible de un proyecto en función del tiempo.
 
-Diagramas para retrospectivas: Incluye la espina de pez (Ishikawa) y el diagrama de árbol, utilizados para analizar problemas y encontrar soluciones.
+**Diagramas para retrospectivas:** Incluye la espina de pez (Ishikawa) y el diagrama de árbol, utilizados para analizar problemas y encontrar soluciones.
 
 # DIAGRAMA CONCEPTUAL
 

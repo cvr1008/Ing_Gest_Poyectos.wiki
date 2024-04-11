@@ -11,14 +11,23 @@ En resumen, estos tres roles son fundamentales para el funcionamiento efectivo d
 
 # GLOSARIO DE TÉRMINOS 
 **Propietario del producto:** Persona responsable de tomar decisiones del cliente y garantizar el valor del producto.
+
 **Product Owner:** Término en inglés para referirse al Propietario del Producto en Scrum.
+
 **Pila del producto:** Lista priorizada de elementos que representan el trabajo necesario para el producto.
+
 **Desarrollador:** Profesional responsable de realizar el incremento del producto en cada sprint.
+
 **Incremento:** Producto funcional y potencialmente entregable al final de cada Sprint.
+
 **Autogestión:** Capacidad de los equipos para organizarse y tomar decisiones sin supervisión externa.
+
 **Scrum Master:** Responsable de garantizar el cumplimiento de las reglas de Scrum y facilitar el proceso ágil.
+
 **Eventos de Scrum:** Reuniones regulares y eventos que marcan el ritmo del trabajo en Scrum.
+
 **Sprint:** Periodo de tiempo fijo y corto durante el cual se lleva a cabo el trabajo para entregar un incremento del producto.
+
 **Artefactos de Scrum:** Elementos tangibles que se crean o actualizan durante el trabajo en Scrum, como la Pila del Producto y el Incremento.
 
 # DIAGRAMA CONCEPTUAL

@@ -29,17 +29,17 @@ Pregunta: ¿Cuál es el objetivo principal de la entrega de valor en la agilidad
 
 Respuesta: El objetivo principal de la entrega de valor en la agilidad es proporcionar continuamente resultados significativos y útiles al cliente, colaborando estrechamente con el equipo y compartiendo su visión.
 
-Pregunta: ¿Cómo se diferencia el desarrollo iterativo e incremental de un enfoque basado en un plan detallado y completo?
+**¿Cómo se diferencia el desarrollo iterativo e incremental de un enfoque basado en un plan detallado y completo?**
 
-Respuesta: El desarrollo iterativo e incremental implica construir el producto desde un "mínimo viable" y agregar incrementos progresivos, en contraste con un enfoque basado en un plan detallado y completo que sigue un camino predeterminado sin permitir ajustes durante el proceso.
+El desarrollo iterativo e incremental implica construir el producto desde un "mínimo viable" y agregar incrementos progresivos, en contraste con un enfoque basado en un plan detallado y completo que sigue un camino predeterminado sin permitir ajustes durante el proceso.
 
-Pregunta: ¿Por qué es importante mantener un ritmo de trabajo sostenible según el texto?
+**¿Por qué es importante mantener un ritmo de trabajo sostenible según el texto?**
 
-Respuesta: Es importante mantener un ritmo de trabajo sostenible para evitar que el trabajo se expanda para llenar el tiempo disponible (Ley de Parkinson) y para prevenir la presión causada por descubrir retrasos demasiado tarde, lo que puede afectar la calidad y eficiencia del trabajo.
+Es importante mantener un ritmo de trabajo sostenible para evitar que el trabajo se expanda para llenar el tiempo disponible (Ley de Parkinson) y para prevenir la presión causada por descubrir retrasos demasiado tarde, lo que puede afectar la calidad y eficiencia del trabajo.
 
-Pregunta: ¿Qué implica el principio de "personas sobre procesos" en la agilidad?
+**¿Qué implica el principio de "personas sobre procesos" en la agilidad?**
 
-Respuesta: El principio de "personas sobre procesos" implica que la inteligencia colectiva del equipo y su conocimiento tácito son responsables directos de la calidad del producto, destacando la importancia de la colaboración y el trabajo en equipo sobre los procedimientos y procesos estrictos.
+El principio de "personas sobre procesos" implica que la inteligencia colectiva del equipo y su conocimiento tácito son responsables directos de la calidad del producto, destacando la importancia de la colaboración y el trabajo en equipo sobre los procedimientos y procesos estrictos.
 
 # ENLACES DE INTERÉS
 

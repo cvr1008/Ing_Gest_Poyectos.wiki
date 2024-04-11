@@ -19,7 +19,7 @@ La gestión ágil surge como una alternativa a la gestión predictiva, destacand
 
 **Modelo de procesos:** Estructura o método utilizado para gestionar y ejecutar actividades relacionadas con un proyecto o proceso.
 
-**Entorno de trabajo: ** Contexto laboral en el que se desarrollan actividades y proyectos.
+**Entorno de trabajo:** Contexto laboral en el que se desarrollan actividades y proyectos.
 
 **Desarrollo de software:** Proceso de creación, diseño y programación de aplicaciones informáticas.
 

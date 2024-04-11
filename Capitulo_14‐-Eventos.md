@@ -32,11 +32,11 @@ Scrum es un enfoque ágil que se centra en la entrega continua de valor a travé
 
 # PREGUNTAS DE COMPRENSIÓN
 
-¿Cuál es el propósito de la reunión de planificación del sprint en Scrum?
+**¿Cuál es el propósito de la reunión de planificación del sprint en Scrum?**
 
 La reunión de planificación del sprint en Scrum tiene como objetivo establecer los objetivos y el plan de trabajo para el próximo sprint, donde el equipo y el propietario del producto colaboran para definir qué se hará y cómo se llevará a cabo.
 
-¿Por qué es importante la operativa visible en el contexto de Scrum?
+**¿Por qué es importante la operativa visible en el contexto de Scrum?**
 
 La operativa visible es importante en Scrum porque permite que el progreso y los obstáculos sean claramente visibles para todo el equipo, facilitando la identificación temprana de problemas y la toma de decisiones informadas, lo que contribuye a la transparencia y eficacia del proceso de desarrollo.
 

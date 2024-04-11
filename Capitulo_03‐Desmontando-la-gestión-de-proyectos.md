@@ -11,11 +11,9 @@ Estos elementos proporcionan una perspectiva clara y simplificada de la gestión
 
 
 # GLOSARIO DE TÉRMINOS
-### Desarrollo completo del proyecto: 
-El desarrollo del proyecto es el proceso de crear o mejorar un producto, proyecto o sistema a lo largo del tiempo. El desarrollo completo es una estrategia de desarrollo de proyectos donde la descripción del producto deseado está disponible desde el inicio, permitiendo una planificación detallada.
+#### Desarrollo completo del proyecto: El desarrollo del proyecto es el proceso de crear o mejorar un producto, proyecto o sistema a lo largo del tiempo. El desarrollo completo es una estrategia de desarrollo de proyectos donde la descripción del producto deseado está disponible desde el inicio, permitiendo una planificación detallada.
 
-### Desarrollo incremental del proyecto:
-Es una táctica de desarrollo que involucra la entrega progresiva de funcionalidades o partes del producto a lo largo del tiempo. Se suelen priorizar los aspectos más importantes y se entregan en plazos más cortos.
+#### Desarrollo incremental del proyecto: Es una táctica de desarrollo que involucra la entrega progresiva de funcionalidades o partes del producto a lo largo del tiempo. Se suelen priorizar los aspectos más importantes y se entregan en plazos más cortos.
 
 ### Trabajo secuencial:
 También se le llama trabajo en cascada. Es una forma de realizar las distintas  fases del trabajo una tras otra en una secuencia ordenada.

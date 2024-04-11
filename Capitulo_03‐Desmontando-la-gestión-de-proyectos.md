@@ -19,7 +19,7 @@ Estos elementos proporcionan una perspectiva clara y simplificada de la gestión
 
 **Trabajo concurrente:** Es una metodología en la que las diferentes fases del trabajo se superponen en el tiempo, permitiendo una ejecución más eficiente. Esto significa que no se requiere la finalización de ciertas tareas para poder empezar a ejecutar otras.
 
-**Conocimiento explícito: ** También conocido como conocimiento codificado. Es un conocimiento que puede transmitirse con lenguaje formal y sistemático. Se relaciona con manuales de instrucciones o documentación técnica que explican cómo realizar una tarea concreta.
+**Conocimiento explícito:** También conocido como conocimiento codificado. Es un conocimiento que puede transmitirse con lenguaje formal y sistemático. Se relaciona con manuales de instrucciones o documentación técnica que explican cómo realizar una tarea concreta.
 
 **Conocimiento tácito:** Es un conocimiento implícito, personal, específico del contexto, y por tanto difícil de formalizar y comunicar. Es la habilidad que se posee para realizar una actividad sin instrucciones previas.
 
@@ -31,23 +31,23 @@ Estos elementos proporcionan una perspectiva clara y simplificada de la gestión
 
 
 # PREGUNTAS DE COMPRENSIÓN
-¿Cuál es la diferencia fundamental entre el desarrollo completo y el desarrollo incremental según el texto?
+**¿Cuál es la diferencia fundamental entre el desarrollo completo y el desarrollo incremental según el texto?**
 
 El desarrollo completo implica tener una descripción detallada del producto desde el inicio del proyecto, mientras que el desarrollo incremental involucra la entrega progresiva de funcionalidades a lo largo del tiempo, con la descripción completa evolucionando durante el desarrollo.
 
-¿Cuál es la principal diferencia entre el trabajo secuencial y el trabajo concurrente en el contexto del texto?
+**¿Cuál es la principal diferencia entre el trabajo secuencial y el trabajo concurrente en el contexto del texto?**
 
 El trabajo secuencial implica realizar las fases del trabajo una tras otra en una secuencia ordenada, mientras que el trabajo concurrente implica superponer las diferentes fases en el tiempo para una ejecución más eficiente.
 
-¿Cuál es la importancia del conocimiento tácito en el desarrollo de proyectos según el texto?
+**¿Cuál es la importancia del conocimiento tácito en el desarrollo de proyectos según el texto?**
 
 El conocimiento tácito, que se basa en la experiencia y habilidades de las personas, es crucial para la calidad y el éxito del resultado final del proyecto, especialmente en entornos donde la creatividad y la adaptabilidad son importantes.
 
-¿Cuál es el objetivo principal de la gestión evolutiva según el texto?
+**¿Cuál es el objetivo principal de la gestión evolutiva según el texto?**
 
 El objetivo principal de la gestión evolutiva es entregar rápidamente un producto mínimo viable y aumentar su valor de manera continua a través de estrategias como el desarrollo incremental y el solapamiento de fases de trabajo.
 
-¿Qué característica distingue a Scrum como un marco ágil de gestión de proyectos según el texto?
+**¿Qué característica distingue a Scrum como un marco ágil de gestión de proyectos según el texto?**
 
 Scrum se distingue por su enfoque en el desarrollo incremental, el solapamiento de fases de desarrollo, y la confianza en el conocimiento tácito de las personas, además de promover equipos autónomos y autogestionados que colaboran abiertamente.
 

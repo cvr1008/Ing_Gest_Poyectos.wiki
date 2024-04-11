@@ -25,20 +25,20 @@ Los artefactos en el desarrollo ágil facilitan la aplicación de los principios
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN 
 
-Pregunta: ¿Cómo facilitan los artefactos en el desarrollo ágil la aplicación de los principios ágiles?
+**¿Cómo facilitan los artefactos en el desarrollo ágil la aplicación de los principios ágiles?**
 
-Respuesta: Los artefactos en el desarrollo ágil facilitan la aplicación de los principios ágiles al proporcionar herramientas tangibles o documentos que guían el proceso de desarrollo y permiten la adaptación a los cambios en las circunstancias del cliente.
+Los artefactos en el desarrollo ágil facilitan la aplicación de los principios ágiles al proporcionar herramientas tangibles o documentos que guían el proceso de desarrollo y permiten la adaptación a los cambios en las circunstancias del cliente.
 
-Pregunta: ¿Cuál es la función de la Pila del Producto en el contexto de la entrega de valor y el desarrollo iterativo e incremental?
+**¿Cuál es la función de la Pila del Producto en el contexto de la entrega de valor y el desarrollo iterativo e incremental?**
 
-Respuesta: La Pila del Producto prioriza las historias más valiosas para centrar los esfuerzos en la entrega de valor, y al ser un documento flexible, permite el desarrollo iterativo e incremental al ser capaz de adaptarse a los cambios en las circunstancias del cliente.
+La Pila del Producto prioriza las historias más valiosas para centrar los esfuerzos en la entrega de valor, y al ser un documento flexible, permite el desarrollo iterativo e incremental al ser capaz de adaptarse a los cambios en las circunstancias del cliente.
 
-Pregunta: ¿Qué propósito cumple la Pila del Sprint y cómo contribuye a la operativa visible del equipo?
+**¿Qué propósito cumple la Pila del Sprint y cómo contribuye a la operativa visible del equipo?**
 
-Respuesta: La Pila del Sprint delimita el trabajo de cada iteración y proporciona visibilidad sobre el progreso del sprint, permitiendo al equipo conocer el estado del sprint con un simple vistazo y facilitando la comunicación interna.
+La Pila del Sprint delimita el trabajo de cada iteración y proporciona visibilidad sobre el progreso del sprint, permitiendo al equipo conocer el estado del sprint con un simple vistazo y facilitando la comunicación interna.
 
-Pregunta: ¿Por qué es importante la entrega continua de incrementos en el desarrollo ágil y cómo contribuye al ritmo de avance del equipo?
+¿Por qué es importante la entrega continua de incrementos en el desarrollo ágil y cómo contribuye al ritmo de avance del equipo?
 
-Respuesta: La entrega continua de incrementos permite verificar si se está generando valor al presentar partes del producto terminadas y listas para su uso al final de cada sprint, y marca el ritmo de avance del equipo al proporcionar un punto de referencia claro para medir el progreso.
+La entrega continua de incrementos permite verificar si se está generando valor al presentar partes del producto terminadas y listas para su uso al final de cada sprint, y marca el ritmo de avance del equipo al proporcionar un punto de referencia claro para medir el progreso.
 
 # ENLACES DE INTERÉS

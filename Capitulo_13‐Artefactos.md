@@ -4,23 +4,23 @@ Los artefactos en el desarrollo ágil facilitan la aplicación de los principios
 
 # GLOSARIO DE TÉRMINOS
 
-Artefactos: Elementos tangibles o documentos utilizados en el desarrollo ágil para facilitar la implementación de los principios ágiles.
+**Artefactos:** Elementos tangibles o documentos utilizados en el desarrollo ágil para facilitar la implementación de los principios ágiles.
 
-Pila del Producto: Lista de requisitos priorizados que guía el desarrollo del producto y se adapta a los cambios en las circunstancias del cliente.
+**Pila del Producto:** Lista de requisitos priorizados que guía el desarrollo del producto y se adapta a los cambios en las circunstancias del cliente.
 
-Entrega de valor: Proceso de proporcionar resultados valiosos al cliente, enfocándose en las historias que aportan mayor valor.
+**Entrega de valor:** Proceso de proporcionar resultados valiosos al cliente, enfocándose en las historias que aportan mayor valor.
 
-Desarrollo iterativo e incremental: Enfoque de desarrollo que implica construir el producto en pequeños pasos progresivos y flexibles.
+**Desarrollo iterativo e incremental:** Enfoque de desarrollo que implica construir el producto en pequeños pasos progresivos y flexibles.
 
-Operativa visible: Práctica de comunicar de manera clara y accesible la información relevante sobre el producto o el sprint.
+**Operativa visible:** Práctica de comunicar de manera clara y accesible la información relevante sobre el producto o el sprint.
 
-Pila del Sprint: Lista de tareas o historias seleccionadas para ser completadas durante un sprint específico.
+**Pila del Sprint:** Lista de tareas o historias seleccionadas para ser completadas durante un sprint específico.
 
-Incremento: Parte del producto terminada y lista para su uso al final de cada sprint.
+**Incremento:** Parte del producto terminada y lista para su uso al final de cada sprint.
 
-Radiador de información: Herramienta que muestra de manera clara y visible el estado o la información relevante de un proyecto o proceso.
+**Radiador de información:** Herramienta que muestra de manera clara y visible el estado o la información relevante de un proyecto o proceso.
 
-Ritmo de avance: Velocidad o progreso en el desarrollo del producto, marcado por la entrega continua de incrementos.
+**Ritmo de avance:** Velocidad o progreso en el desarrollo del producto, marcado por la entrega continua de incrementos.
 
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN 

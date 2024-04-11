@@ -25,6 +25,8 @@ En este capítulo se diferencia entre estar comprometido e implicado en un proye
 **Éxito del proyecto:** El logro de los objetivos y resultados esperados, dentro del alcance, el tiempo y los recursos previstos, satisfaciendo las necesidades y expectativas de las partes interesadas.
 
 # DIAGRAMA CONCEPTUAL
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162354668/40acbf7a-e328-4e74-a843-748b9f9e6750)
+
 # PREGUNTAS DE COMPRENSIÓN
 **¿Cuál es la diferencia fundamental entre las personas "comprometidas" y "implicadas" en un proyecto?**
 Las personas "comprometidas" están directamente involucradas en la construcción del producto o desarrollo del servicio, mientras que las "implicadas" son otras partes interesadas con un nivel de involucramiento menor.

@@ -3,25 +3,25 @@ El texto destaca la importancia de las personas en la implementación de los pri
 
 # GLOSARIO DE TÉRMINOS:
 
-Principios ágiles: Conjunto de valores y principios que guían el desarrollo de software ágil, enfocándose en la entrega temprana de valor, la adaptabilidad al cambio y la colaboración entre individuos y equipos.
+**Principios ágiles:** Conjunto de valores y principios que guían el desarrollo de software ágil, enfocándose en la entrega temprana de valor, la adaptabilidad al cambio y la colaboración entre individuos y equipos.
 
-Propietario del producto: Responsable de gestionar y priorizar la lista de requisitos del producto, representando al cliente y comunicando su visión al equipo de desarrollo.
+**Propietario del producto:** Responsable de gestionar y priorizar la lista de requisitos del producto, representando al cliente y comunicando su visión al equipo de desarrollo.
 
-Entrega temprana y continua de valor: Proceso de proporcionar de manera rápida y constante resultados valiosos al cliente, permitiendo adaptaciones según las necesidades cambiantes.
+**Entrega temprana y continua de valor:** Proceso de proporcionar de manera rápida y constante resultados valiosos al cliente, permitiendo adaptaciones según las necesidades cambiantes.
 
-Desarrolladores: Miembros del equipo encargados de producir incrementos de producto en cada iteración, manteniendo un ritmo de trabajo sostenible y aplicando mejoras continuas en sus métodos.
+**Desarrolladores:** Miembros del equipo encargados de producir incrementos de producto en cada iteración, manteniendo un ritmo de trabajo sostenible y aplicando mejoras continuas en sus métodos.
 
-Ritmo de trabajo sostenible: Mantener una velocidad de trabajo que evite la fatiga y la baja calidad del trabajo, permitiendo una entrega constante y de calidad.
+**Ritmo de trabajo sostenible:** Mantener una velocidad de trabajo que evite la fatiga y la baja calidad del trabajo, permitiendo una entrega constante y de calidad.
 
-Actitud proactiva: Enfoque activo y anticipado hacia la resolución de problemas y la mejora continua, buscando siempre oportunidades para optimizar el proceso.
+**Actitud proactiva:** Enfoque activo y anticipado hacia la resolución de problemas y la mejora continua, buscando siempre oportunidades para optimizar el proceso.
 
-Inteligencia colectiva: Suma de conocimientos, habilidades y experiencia de todos los miembros del equipo, que se utiliza para tomar decisiones y resolver problemas de manera colaborativa.
+**Inteligencia colectiva:** Suma de conocimientos, habilidades y experiencia de todos los miembros del equipo, que se utiliza para tomar decisiones y resolver problemas de manera colaborativa.
 
-Comunicación honesta y fluida: Establecer un intercambio abierto y sincero de información entre todos los miembros del equipo, fomentando la transparencia y la confianza.
+**Comunicación honesta y fluida:** Establecer un intercambio abierto y sincero de información entre todos los miembros del equipo, fomentando la transparencia y la confianza.
 
-Resolución de impedimentos: Proceso de identificar y solucionar obstáculos que puedan afectar el progreso del equipo, facilitando así un flujo de trabajo sin interrupciones.
+**Resolución de impedimentos:** Proceso de identificar y solucionar obstáculos que puedan afectar el progreso del equipo, facilitando así un flujo de trabajo sin interrupciones.
 
-Marco Scrum: Metodología ágil utilizada para gestionar y controlar el desarrollo de productos complejos, que se basa en roles definidos, eventos, artefactos y principios ágiles para maximizar el valor entregado.
+**Marco Scrum:** Metodología ágil utilizada para gestionar y controlar el desarrollo de productos complejos, que se basa en roles definidos, eventos, artefactos y principios ágiles para maximizar el valor entregado.
 
 
 

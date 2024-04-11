@@ -15,15 +15,15 @@ Scrum es un enfoque ágil que se centra en la entrega continua de valor a travé
 
 **Operativa visible:** Práctica de hacer que el progreso y los obstáculos sean claramente visibles para todo el equipo, facilitando la identificación temprana de problemas y la toma de decisiones informadas.
 
-**Cadencia y sincronización global: **Establecimiento de un ritmo regular de entregas y reuniones para permitir la previsibilidad y la coordinación eficiente del trabajo entre equipos.
+**Cadencia y sincronización global:** Establecimiento de un ritmo regular de entregas y reuniones para permitir la previsibilidad y la coordinación eficiente del trabajo entre equipos.
 
 **Reunión de planificación del sprint:** Evento en el que el equipo y el propietario del producto colaboran para establecer los objetivos y el plan de trabajo para el próximo sprint.
 
 **Scrum diario:** Breve reunión diaria en la que el equipo comparte su progreso, identifica impedimentos y coordina el trabajo para el día.
 
-**Revisión del sprint: **Reunión al final de cada sprint donde el equipo presenta el trabajo completado al propietario del producto y recibe retroalimentación.
+**Revisión del sprint:** Reunión al final de cada sprint donde el equipo presenta el trabajo completado al propietario del producto y recibe retroalimentación.
 
-**Retrospectiva del sprint: **Reunión al final de cada sprint donde el equipo reflexiona sobre su desempeño y colabora para identificar mejoras en los procesos de trabajo.
+**Retrospectiva del sprint:** Reunión al final de cada sprint donde el equipo reflexiona sobre su desempeño y colabora para identificar mejoras en los procesos de trabajo.
 
 
 # DIAGRAMA CONCEPTUAL

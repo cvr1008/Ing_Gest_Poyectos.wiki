@@ -11,11 +11,11 @@ La gestión ágil surge como una alternativa a la gestión predictiva, destacand
 
 **Mínimo viable:** Producto con las características mínimas necesarias para ser lanzado al mercado y obtener retroalimentación del cliente.
 
-**Crisis del software: **Período histórico caracterizado por problemas y desafíos en el desarrollo de software.
+**Crisis del software:** Período histórico caracterizado por problemas y desafíos en el desarrollo de software.
 
 **Ingeniería del software:** Disciplina científica relacionada con el desarrollo, operación y mantenimiento de sistemas informáticos.
 
-**Marco ágil: ** Conjunto de prácticas y principios utilizados para gestionar proyectos de forma ágil.
+**Marco ágil:** Conjunto de prácticas y principios utilizados para gestionar proyectos de forma ágil.
 
 **Modelo de procesos:** Estructura o método utilizado para gestionar y ejecutar actividades relacionadas con un proyecto o proceso.
 

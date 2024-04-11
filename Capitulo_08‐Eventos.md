@@ -1,7 +1,7 @@
 # RESUMEN
 Scrum, un marco de trabajo ágil para el desarrollo de productos, se basa en una serie de prácticas y actividades que forman la rutina de trabajo. En el centro de este proceso se encuentra el Sprint, una iteración fija de trabajo enfocada en un objetivo específico. La Reunión de Planificación del Sprint marca el inicio de cada iteración, determinando las tareas necesarias y el objetivo a alcanzar. Durante el Sprint, se lleva a cabo el Scrum Diario, una breve reunión diaria para sincronizar el trabajo y detectar impedimentos. Al final del Sprint, se realiza la Revisión del Sprint, donde se muestra el incremento desarrollado y se recogen sugerencias. Finalmente, la Retrospectiva del Sprint permite al equipo reflexionar sobre su forma de trabajo y planificar mejoras para futuras iteraciones. Estas prácticas proporcionan un marco flexible y colaborativo que permite a los equipos adaptarse rápidamente a los cambios y mejorar continuamente su proceso de desarrollo.
 # Glosario de terminos
--Scrum: Marco de trabajo ágil para el desarrollo de productos.ç
+**Scrum:** Marco de trabajo ágil para el desarrollo de productos.ç
 
 **Sprint:** Iteración fija de trabajo con un objetivo concreto dentro del proyecto.
 
@@ -17,7 +17,7 @@ Scrum, un marco de trabajo ágil para el desarrollo de productos, se basa en una
 
 **Desarrolladores:** Miembros del equipo encargados de llevar a cabo las tareas definidas en el sprint.
 
-**Scrum Master: **Facilitador del equipo Scrum, encargado de garantizar que se sigan los principios y prácticas de Scrum.
+**Scrum Master:** Facilitador del equipo Scrum, encargado de garantizar que se sigan los principios y prácticas de Scrum.
 
 **Incremento:** Producto funcional y útil desarrollado al final de cada sprint.
 

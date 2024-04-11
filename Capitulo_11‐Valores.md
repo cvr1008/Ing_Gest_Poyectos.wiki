@@ -5,27 +5,27 @@ Cultura empresarial: Se refiere al conjunto de valores, creencias, normas y comp
 
 # GLOSARIO DE TERMINOS
 
-Agilidad: En el contexto empresarial, la agilidad se refiere a la capacidad de una organización para adaptarse y responder rápidamente a los cambios en el entorno, manteniendo al mismo tiempo la calidad y la eficiencia.
+**Agilidad:** En el contexto empresarial, la agilidad se refiere a la capacidad de una organización para adaptarse y responder rápidamente a los cambios en el entorno, manteniendo al mismo tiempo la calidad y la eficiencia.
 
-Asertividad: La capacidad de expresar opiniones, deseos y necesidades de manera clara, directa y respetuosa, sin agresividad ni pasividad.
+**Asertividad:** La capacidad de expresar opiniones, deseos y necesidades de manera clara, directa y respetuosa, sin agresividad ni pasividad.
 
-Valoración del talento: Reconocer y apreciar las habilidades, conocimientos y contribuciones de los individuos dentro de la organización.
+**Valoración del talento:** Reconocer y apreciar las habilidades, conocimientos y contribuciones de los individuos dentro de la organización.
 
-Claridad: La transparencia y la comunicación abierta que permite a los miembros del equipo entender claramente los objetivos, expectativas y procedimientos.
+**Claridad:** La transparencia y la comunicación abierta que permite a los miembros del equipo entender claramente los objetivos, expectativas y procedimientos.
 
-Confianza: La creencia en la integridad, habilidades y compromiso de los demás miembros del equipo, así como en la capacidad de la organización para cumplir sus promesas.
+**Confianza:** La creencia en la integridad, habilidades y compromiso de los demás miembros del equipo, así como en la capacidad de la organización para cumplir sus promesas.
 
-Estructura desjerarquizada: Un modelo organizacional en el que se minimizan las jerarquías y se fomenta la colaboración y la toma de decisiones distribuida entre los miembros del equipo.
+**Estructura desjerarquizada:** Un modelo organizacional en el que se minimizan las jerarquías y se fomenta la colaboración y la toma de decisiones distribuida entre los miembros del equipo.
 
-Propósito común: Un objetivo compartido por todos los miembros de la organización que inspira y guía sus acciones individuales y colectivas hacia un resultado deseado.
+**Propósito común:** Un objetivo compartido por todos los miembros de la organización que inspira y guía sus acciones individuales y colectivas hacia un resultado deseado.
 
-Scrum master: Un rol dentro del marco de trabajo Scrum responsable de facilitar el proceso y garantizar que el equipo comprenda y siga los principios y prácticas de Scrum.
+**Scrum master:** Un rol dentro del marco de trabajo Scrum responsable de facilitar el proceso y garantizar que el equipo comprenda y siga los principios y prácticas de Scrum.
 
-Artefactos de Scrum: Los elementos tangibles producidos durante el desarrollo de un proyecto Scrum, como la lista de pendientes, el tablero de tareas y el incremento del producto.
+**Artefactos de Scrum:** Los elementos tangibles producidos durante el desarrollo de un proyecto Scrum, como la lista de pendientes, el tablero de tareas y el incremento del producto.
 
-Eventos de Scrum: Reuniones periódicas y eventos específicos dentro del marco de trabajo Scrum, como las reuniones diarias, las retrospectivas y las revisiones de sprint.
+**Eventos de Scrum:** Reuniones periódicas y eventos específicos dentro del marco de trabajo Scrum, como las reuniones diarias, las retrospectivas y las revisiones de sprint.
 
-Prácticas ágiles complementarias: Técnicas o métodos adicionales que pueden utilizarse junto con Scrum para mejorar la agilidad y el rendimiento del equipo, como Kanban, Extreme Programming (XP) o Lean.
+**Prácticas ágiles complementarias:** Técnicas o métodos adicionales que pueden utilizarse junto con Scrum para mejorar la agilidad y el rendimiento del equipo, como Kanban, Extreme Programming (XP) o Lean.
 
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN

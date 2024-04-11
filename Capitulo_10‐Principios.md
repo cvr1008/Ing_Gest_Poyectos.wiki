@@ -5,21 +5,21 @@ Los principios fundamentales de la agilidad en el trabajo se centran en la entre
 
 # GLOSARIO DE TÉRMINOS
 
-Entrega de valor: La entrega temprana y continua de resultados significativos al cliente.
+**Entrega de valor:** La entrega temprana y continua de resultados significativos al cliente.
 
-Mejora continua: Reflexión constante sobre los métodos de trabajo y los productos/servicios ofrecidos, con el objetivo de mejorar continuamente.
+**Mejora continua:** Reflexión constante sobre los métodos de trabajo y los productos/servicios ofrecidos, con el objetivo de mejorar continuamente.
 
-Desarrollo iterativo e incremental: Construcción del producto en pequeños pasos progresivos en lugar de basarse en un plan inicial completo.
+**Desarrollo iterativo e incremental:** Construcción del producto en pequeños pasos progresivos en lugar de basarse en un plan inicial completo.
 
-Ritmo de trabajo sostenible: Mantener un ritmo de trabajo que evite la expansión innecesaria del esfuerzo y la presión excesiva sobre el equipo.
+**Ritmo de trabajo sostenible:** Mantener un ritmo de trabajo que evite la expansión innecesaria del esfuerzo y la presión excesiva sobre el equipo.
 
-Atención continua a la excelencia: Enfoque en la calidad y la detección temprana de errores en los productos/servicios.
+**Atención continua a la excelencia:** Enfoque en la calidad y la detección temprana de errores en los productos/servicios.
 
-Operativa visible: Compartir información de manera transparente para facilitar la colaboración y la identificación temprana de problemas.
+**Operativa visible:** Compartir información de manera transparente para facilitar la colaboración y la identificación temprana de problemas.
 
-Cadencia y sincronización global: Coordinación de actividades y fechas entre equipos para lograr una entrega sincronizada.
+**Cadencia y sincronización global:** Coordinación de actividades y fechas entre equipos para lograr una entrega sincronizada.
 
-Personas sobre procesos: Reconocimiento de que el conocimiento y la colaboración del equipo son fundamentales para la calidad del producto.
+**Personas sobre procesos:** Reconocimiento de que el conocimiento y la colaboración del equipo son fundamentales para la calidad del producto.
 
 # DIAGRAMA CONCEPTUAL
 

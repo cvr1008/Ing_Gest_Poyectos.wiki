@@ -30,17 +30,17 @@ Cultura empresarial: Se refiere al conjunto de valores, creencias, normas y comp
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
 
-Pregunta: ¿Cuál es la importancia de la cultura empresarial en relación con la agilidad?
+**¿Cuál es la importancia de la cultura empresarial en relación con la agilidad?**
 
-Respuesta: La cultura empresarial puede influir en el éxito de la implementación de la agilidad. Aquellas empresas con valores que potencian la agilidad suelen tener mejores resultados en comparación con aquellas con una cultura más orientada a procesos industriales.
+La cultura empresarial puede influir en el éxito de la implementación de la agilidad. Aquellas empresas con valores que potencian la agilidad suelen tener mejores resultados en comparación con aquellas con una cultura más orientada a procesos industriales.
 
-Pregunta: ¿Qué rol desempeña el Scrum Master dentro del marco de trabajo Scrum?
+**¿Qué rol desempeña el Scrum Master dentro del marco de trabajo Scrum?**
 
-Respuesta: El Scrum Master es responsable de facilitar el proceso de Scrum, garantizando que el equipo comprenda y siga los principios y prácticas de Scrum. Actúa como un coach para el equipo, ayudándoles a resolver impedimentos y promoviendo un ambiente de trabajo colaborativo.
+El Scrum Master es responsable de facilitar el proceso de Scrum, garantizando que el equipo comprenda y siga los principios y prácticas de Scrum. Actúa como un coach para el equipo, ayudándoles a resolver impedimentos y promoviendo un ambiente de trabajo colaborativo.
 
-Pregunta: ¿Qué se entiende por "valoración del talento" en el contexto de la cultura empresarial?
+**¿Qué se entiende por "valoración del talento" en el contexto de la cultura empresarial?**
 
-Respuesta: "Valoración del talento" implica reconocer y apreciar las habilidades, conocimientos y contribuciones individuales de los miembros del equipo dentro de la organización. Es importante para promover un ambiente de trabajo en el que se fomente el desarrollo personal y se reconozca el valor de cada persona en el equipo.
+"Valoración del talento" implica reconocer y apreciar las habilidades, conocimientos y contribuciones individuales de los miembros del equipo dentro de la organización. Es importante para promover un ambiente de trabajo en el que se fomente el desarrollo personal y se reconozca el valor de cada persona en el equipo.
 
 # ENLACES DE INTERÉS
 

@@ -25,6 +25,8 @@ La gestión ágil surge como una alternativa a la gestión predictiva, destacand
 
 # DIAGRAMA CONCEPTUAL
 
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162353881/d29a45e0-0991-4bae-9d22-bfc973a8fc7e)
+
 # PREGUNTAS DE COMPRENSIÓN
 **¿Cuál es la principal diferencia entre la gestión ágil y la gestión predictiva según el texto?**
 

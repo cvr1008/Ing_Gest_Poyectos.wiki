@@ -28,6 +28,7 @@ Estos elementos proporcionan una perspectiva clara y simplificada de la gestión
 **Gestión Evolutiva:** El modelo de gestión evolutiva proporciona un enfoque de gestión de proyectos que prioriza la adaptación continua y la entrega incremental del producto. Este modelo permite una flexibilidad y respuesta rápida a los cambios, como Scrum, ya que es una metodología ágil.
 
 # DIAGRAMA CONCEPTUAL
+![diagramaCap3](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162355058/e33ebecf-9686-4ffa-9feb-1ba0a1a98cda)
 
 
 # PREGUNTAS DE COMPRENSIÓN

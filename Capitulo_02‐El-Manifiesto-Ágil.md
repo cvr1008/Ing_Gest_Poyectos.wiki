@@ -25,6 +25,8 @@ El Manifiesto Ágil, redactado en febrero de 2001 por 17 profesionales del softw
 **Iterativo y continuo:** Proceso de desarrollo caracterizado por ciclos repetitivos de planificación, ejecución, revisión y adaptación.
 
 # DIAGRAMA CONCEPTUAL
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162353881/f69ef36f-f37f-4239-9150-2881cd2f3cdb)
+
 
 # PREGUNTAS DE COMPRENSIÓN
 

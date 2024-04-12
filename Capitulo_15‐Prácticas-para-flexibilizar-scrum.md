@@ -26,14 +26,14 @@ La comunidad profesional aporta diversas prácticas que ayudan a dar forma a las
 
 # PREGUNTAS DE COMPRENSIÓN 
 
-Pregunta 1: ¿Cuál es el propósito principal del gráfico burn down en la gestión ágil de proyectos?
+**¿Cuál es el propósito principal del gráfico burn down en la gestión ágil de proyectos?**
 
-Respuesta: El gráfico burn down se utiliza para monitorizar el ritmo de avance durante un sprint, permitiendo detectar desviaciones que puedan comprometer la entrega al final del mismo.
+El gráfico burn down se utiliza para monitorizar el ritmo de avance durante un sprint, permitiendo detectar desviaciones que puedan comprometer la entrega al final del mismo.
 
-Pregunta 2: ¿Qué es la estimación de póquer y cómo se lleva a cabo?
+**¿Qué es la estimación de póquer y cómo se lleva a cabo?**
 
-Respuesta: La estimación de póquer es un juego de planificación utilizado para estimar el esfuerzo y la duración de las tareas. Cada participante utiliza cartas con valores de Fibonacci para indicar su estimación, mostrando la carta con el valor más aproximado.
+La estimación de póquer es un juego de planificación utilizado para estimar el esfuerzo y la duración de las tareas. Cada participante utiliza cartas con valores de Fibonacci para indicar su estimación, mostrando la carta con el valor más aproximado.
 
-Pregunta 3: ¿Cuál es la finalidad del Kanban en la gestión ágil de proyectos?
+**¿Cuál es la finalidad del Kanban en la gestión ágil de proyectos?**
 
-Respuesta: El Kanban se utiliza para gestionar visualmente un flujo continuo de trabajo, sin dividirlo en sprints. Ayuda a mantener el ritmo de trabajo y permite identificar cuellos de botella y tiempos muertos de manera temprana.
+El Kanban se utiliza para gestionar visualmente un flujo continuo de trabajo, sin dividirlo en sprints. Ayuda a mantener el ritmo de trabajo y permite identificar cuellos de botella y tiempos muertos de manera temprana.

@@ -28,6 +28,7 @@ Scrum utiliza tácticas empíricas como la revisión de iteraciones, el desarrol
 
 
 # DIAGRAMA CONCEPTUAL
+![diagramaCap4 drawio](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162355058/9f2e780f-462d-4c3a-bea5-0ed576c9087d)
 
 
 # PREGUNTAS DE COMPRENSIÓN

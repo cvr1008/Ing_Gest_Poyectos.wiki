@@ -23,7 +23,8 @@ Los principios fundamentales de la agilidad en el trabajo se centran en la entre
 
 # DIAGRAMA CONCEPTUAL
 
-![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162125988/93cba71d-c912-4b8f-9a70-349b8e8f6429)
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162125988/253623bb-657f-4436-b750-db9194f14b78)
+
 
 # PREGUNTAS DE COMPRENSIÓN
 

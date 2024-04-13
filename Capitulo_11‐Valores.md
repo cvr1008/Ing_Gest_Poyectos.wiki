@@ -46,7 +46,6 @@ El Scrum Master es responsable de facilitar el proceso de Scrum, garantizando qu
 "Valoración del talento" implica reconocer y apreciar las habilidades, conocimientos y contribuciones individuales de los miembros del equipo dentro de la organización. Es importante para promover un ambiente de trabajo en el que se fomente el desarrollo personal y se reconozca el valor de cada persona en el equipo.
 
 # ENLACES DE INTERÉS
+[Manual de Scrum](https://scrumlevel.com.)
 
-
-
-
+[Valores de Scrum](https://www.scrumio.com/blog/valores-scrum-como-ponerlos-en-practica/#:~:text=La%20gu%C3%ADa%20Scrum%20propone%20cinco,nunca%20deben%20quebrantar%20tales%20valores.)

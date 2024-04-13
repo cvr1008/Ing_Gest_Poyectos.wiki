@@ -28,6 +28,9 @@ Cultura empresarial: Se refiere al conjunto de valores, creencias, normas y comp
 **Prácticas ágiles complementarias:** Técnicas o métodos adicionales que pueden utilizarse junto con Scrum para mejorar la agilidad y el rendimiento del equipo, como Kanban, Extreme Programming (XP) o Lean.
 
 # DIAGRAMA CONCEPTUAL
+![diagramaCap11 drawio](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162355058/45a572af-c243-46b3-bf02-336e55b7ab71)
+
+
 # PREGUNTAS DE COMPRENSIÓN
 
 **¿Cuál es la importancia de la cultura empresarial en relación con la agilidad?**

@@ -53,5 +53,5 @@ El objetivo principal de la gestión evolutiva es entregar rápidamente un produ
 Scrum se distingue por su enfoque en el desarrollo incremental, el solapamiento de fases de desarrollo, y la confianza en el conocimiento tácito de las personas, además de promover equipos autónomos y autogestionados que colaboran abiertamente.
 
 # ENLACES DE INTERÉS
-
-
+[Ingeniería secuencial](https://www.scrummanager.com/bok/index.php/Ingenier%C3%ADa_secuencial)
+[Diferencias entre la gestión predictiva y evolutiva](https://navegapolis.com/website/diagrama-para-ordenar-el-cajon-de-gestion-agil-predictiva-agile-scrum-etc/)

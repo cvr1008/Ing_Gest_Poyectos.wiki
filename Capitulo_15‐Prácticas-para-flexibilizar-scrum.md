@@ -23,6 +23,8 @@ La comunidad profesional aporta diversas prácticas que ayudan a dar forma a las
 **Diagramas para retrospectivas:** Incluye la espina de pez (Ishikawa) y el diagrama de árbol, utilizados para analizar problemas y encontrar soluciones.
 
 # DIAGRAMA CONCEPTUAL
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162125988/80d3620a-4240-4a8e-a4b3-272226bffec5)
+
 
 # PREGUNTAS DE COMPRENSIÓN 
 

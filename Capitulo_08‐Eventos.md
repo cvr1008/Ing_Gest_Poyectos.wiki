@@ -32,6 +32,7 @@ Scrum, un marco de trabajo ágil para el desarrollo de productos, se basa en una
 **Tablero Kanban:** Herramienta visual utilizada para gestionar y visualizar el flujo de trabajo en Scrum, mostrando las tareas en diferentes columnas según su estado.
 
 # Diagrama conceptual
+![07 drawio](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/160880692/8367de12-86c3-4d67-832b-9fda4bf32819)
 # Preguntas de comprension
 ¿Cuál es el propósito principal de la reunión de planificación del sprint en Scrum?
 ¿Qué ocurre durante el Scrum diario y cuál es su duración recomendada?

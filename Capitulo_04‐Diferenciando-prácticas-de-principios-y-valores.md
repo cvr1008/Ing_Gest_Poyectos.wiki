@@ -54,3 +54,8 @@ El principio de autogestión establece que los equipos Scrum son responsables de
 
 
 # ENLACES DE INTERÉS
+[Artefactos de Scrum](https://www2.deloitte.com/es/es/pages/technology/articles/artefactos-scrum.html)
+
+[Roles de Scrum](https://www2.deloitte.com/es/es/pages/technology/articles/roles-y-responsabilidades-scrum.html)
+
+[Autogestión](https://discoveryfast.com/equipos-autogestionados/)

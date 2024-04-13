@@ -54,4 +54,9 @@ Scrum se distingue por su enfoque en el desarrollo incremental, el solapamiento 
 
 # ENLACES DE INTERÉS
 [Ingeniería secuencial](https://www.scrummanager.com/bok/index.php/Ingenier%C3%ADa_secuencial)
+
 [Diferencias entre la gestión predictiva y evolutiva](https://navegapolis.com/website/diagrama-para-ordenar-el-cajon-de-gestion-agil-predictiva-agile-scrum-etc/)
+
+[Trabajo secuencial](https://doc.hpc.iter.es/2023.03/slurm/how_to_slurm_sequential_jobs/)
+
+[Conocimiento tácito y explícito](https://www.innguma.com/conocimiento-tacito-y-explicito-en-inteligencia-competitiva/#:~:text=El%20conocimiento%20expl%C3%ADcito%20es%20aquello,se%20comunica%20de%20manera%20indirecta.)

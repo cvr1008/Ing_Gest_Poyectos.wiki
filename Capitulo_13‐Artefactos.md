@@ -23,6 +23,8 @@ Los artefactos en el desarrollo ágil facilitan la aplicación de los principios
 **Ritmo de avance:** Velocidad o progreso en el desarrollo del producto, marcado por la entrega continua de incrementos.
 
 # DIAGRAMA CONCEPTUAL
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162125988/aff7db60-bb05-48db-9ddd-22d3caa0e6f8)
+
 # PREGUNTAS DE COMPRENSIÓN 
 
 **¿Cómo facilitan los artefactos en el desarrollo ágil la aplicación de los principios ágiles?**

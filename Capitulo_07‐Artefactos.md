@@ -30,6 +30,8 @@ Estos artefactos sirven como herramientas fundamentales para la planificación, 
 **Reunión de planificación del sprint:** Evento en el que el equipo selecciona las historias de usuario y define las tareas para el próximo sprint.
 
 # DIAGRAMA CONCEPTUAL
+![07 drawio](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/160880692/8367de12-86c3-4d67-832b-9fda4bf32819)
+
 # PREGUNTAS DE COMPRENSIÓN
 **¿Cuáles son los tres artefactos clave destacados en el capítulo sobre Scrum?**
 Los tres artefactos clave son la Pila del Producto, la Pila del Sprint y el Incremento.

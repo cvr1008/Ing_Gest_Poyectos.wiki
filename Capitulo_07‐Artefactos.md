@@ -30,6 +30,7 @@ Estos artefactos sirven como herramientas fundamentales para la planificación, 
 **Reunión de planificación del sprint:** Evento en el que el equipo selecciona las historias de usuario y define las tareas para el próximo sprint.
 
 # DIAGRAMA CONCEPTUAL
+![image](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/162354668/03ca6441-1e1a-4c40-9e83-fc3244ee6ed5)
 
 # PREGUNTAS DE COMPRENSIÓN
 **¿Cuáles son los tres artefactos clave destacados en el capítulo sobre Scrum?**

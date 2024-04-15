@@ -36,15 +36,15 @@ En este apartado se presentan los conceptos fundamentales de medición y estimac
 ![08](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/160880692/ece58519-efd9-4582-8c10-19becdf1ece9)
 # PREGUNTAS DE COMPRENSION
 
--¿Por qué se enfatiza en Scrum la importancia de medir el trabajo restante en lugar del trabajo ya realizado?
+-¿Por qué se enfatiza en Scrum la importancia de medir el trabajo restante en lugar del trabajo ya realizado? Se enfatiza en Scrum la importancia de medir el trabajo restante en lugar del trabajo ya realizado porque permite tener una visión más precisa del progreso y del tiempo restante para completar las tareas. En Scrum, el enfoque se centra en lo que queda por hacer para cumplir con los objetivos del sprint, lo que ayuda a ajustar las estrategias y tomar decisiones basadas en la situación actual del proyecto.
 
--¿Qué son las unidades relativas y por qué se utilizan en la estimación ágil?
+-¿Qué son las unidades relativas y por qué se utilizan en la estimación ágil? Las unidades relativas son medidas de tamaño utilizadas en la estimación ágil para comparar la complejidad de las tareas entre sí. Estas unidades, como los puntos de historia, son relativas y abstractas, lo que significa que no se basan en unidades de tiempo estándar. Se utilizan en lugar de estimaciones precisas de tiempo para evitar la sobreingeniería y permitir una estimación más rápida y flexible del trabajo.
 
--¿Cuál es el propósito de la reunión de planificación del sprint en Scrum?
+-¿Cuál es el propósito de la reunión de planificación del sprint en Scrum? El propósito de la reunión de planificación del sprint en Scrum es establecer los objetivos del sprint y planificar cómo el equipo trabajará para alcanzarlos. Durante esta reunión, el equipo selecciona las historias de usuario que se abordarán en el sprint, descompone estas historias en tareas más pequeñas y estima el esfuerzo necesario para completarlas.
 
--¿Cómo se calcula la velocidad del equipo en Scrum y para qué se utiliza esta métrica?
+-¿Cómo se calcula la velocidad del equipo en Scrum y para qué se utiliza esta métrica? La velocidad del equipo en Scrum se calcula dividiendo la cantidad de trabajo completado en un sprint por la duración del sprint. Esta métrica se utiliza para prever cuánto trabajo puede realizar el equipo en futuros sprints y para planificar la capacidad del equipo. También ayuda a identificar tendencias y a realizar ajustes en la planificación del proyecto según sea necesario.
 
--¿Cuál es la diferencia entre el tiempo ideal y el tiempo real al estimar el esfuerzo en Scrum, y por qué es importante tener en cuenta esta distinción?
+-¿Cuál es la diferencia entre el tiempo ideal y el tiempo real al estimar el esfuerzo en Scrum, y por qué es importante tener en cuenta esta distinción? La diferencia entre el tiempo ideal y el tiempo real al estimar el esfuerzo en Scrum radica en las condiciones en las que se realiza el trabajo. El tiempo ideal se refiere al tiempo necesario para completar una tarea en condiciones ideales, sin interrupciones ni distracciones. Por otro lado, el tiempo real tiene en cuenta las interrupciones, los imprevistos y otros factores que pueden afectar la duración real del trabajo. Es importante tener en cuenta esta distinción para realizar estimaciones más realistas y evitar la frustración o el estrés asociado con metas inalcanzables.
 
 # ENLACES DE INTERES
 

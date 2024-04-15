@@ -45,5 +45,6 @@ Scrum, un marco de trabajo ágil para el desarrollo de productos, se basa en una
 ¿Cuál es el rol del Scrum Master durante la reunión de planificación del sprint? Durante la reunión de planificación del sprint, el Scrum Master actúa como moderador, asegurándose de que se cumplan los objetivos de la reunión, facilitando el diálogo entre el propietario del producto y los desarrolladores, y asegurando que se llegue a un acuerdo sobre qué se incluirá en el incremento del producto y cómo se llevará a cabo el trabajo seleccionado.
 
 # Enlaces de interes
-[The Scrum Guide](https://scrumguides.org/):
+[The Scrum Guide](https://scrumguides.org/)
+
 https://agilemanifesto.org/

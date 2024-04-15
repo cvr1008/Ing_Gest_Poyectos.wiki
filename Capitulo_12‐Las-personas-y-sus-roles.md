@@ -22,17 +22,8 @@ El texto destaca la importancia de las personas en la implementación de los pri
 **Resolución de impedimentos:** Proceso de identificar y solucionar obstáculos que puedan afectar el progreso del equipo, facilitando así un flujo de trabajo sin interrupciones.
 
 **Marco Scrum:** Metodología ágil utilizada para gestionar y controlar el desarrollo de productos complejos, que se basa en roles definidos, eventos, artefactos y principios ágiles para maximizar el valor entregado.
-
-
-
-
-
-
-
-
-
 # DIAGRAMA CONCEPTUAL
-
+![13 drawio](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/160880692/448ee4aa-8d4a-44ec-9295-e0bb9ef319c6)
 # PREGUNTAS DE COMPRENSIÓN
 
 **¿Qué importancia tienen las personas en la implementación de los principios ágiles según el texto?**

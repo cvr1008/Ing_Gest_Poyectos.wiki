@@ -37,3 +37,4 @@ La historia de la gallina y el cerdo, donde la gallina propone abrir un restaura
 **¿Cómo se relaciona la historia de la gallina y el cerdo con el contexto de Scrum?**
 En Scrum, se suele referir a los comprometidos como "cerdos" y a los implicados como "gallinas", para diferenciar quiénes están más directamente involucrados en el proyecto y quiénes son partes interesadas periféricas.
 # ENLACES DE INTERÉS
+https://agilemanifesto.org/

@@ -36,3 +36,4 @@ El Scrum Master es responsable de garantizar que el marco Scrum funcione correct
 
 
 # ENLACES DE INTERÉS
+https://www2.deloitte.com/es/es/pages/technology/articles/roles-y-responsabilidades-scrum.html

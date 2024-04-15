@@ -48,3 +48,4 @@ Se enfatiza la colaboración con el cliente sobre la negociación contractual po
 
 
 # ENLACES DE INTERÉS
+https://agilemanifesto.org/iso/es/principles.html

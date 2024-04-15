@@ -33,7 +33,7 @@ En este apartado se presentan los conceptos fundamentales de medición y estimac
 **Propietario del producto:** Persona responsable de maximizar el valor del producto y gestionar la lista de prioridades.
 
 # DIAGRAMA CONCEPTUAL
-
+![08](https://github.com/cvr1008/Ing_Gest_Poyectos/assets/160880692/ece58519-efd9-4582-8c10-19becdf1ece9)
 # PREGUNTAS DE COMPRENSION
 
 -¿Por qué se enfatiza en Scrum la importancia de medir el trabajo restante en lugar del trabajo ya realizado?

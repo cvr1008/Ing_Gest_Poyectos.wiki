@@ -47,7 +47,8 @@ En este apartado se presentan los conceptos fundamentales de medición y estimac
 -¿Cuál es la diferencia entre el tiempo ideal y el tiempo real al estimar el esfuerzo en Scrum, y por qué es importante tener en cuenta esta distinción? La diferencia entre el tiempo ideal y el tiempo real al estimar el esfuerzo en Scrum radica en las condiciones en las que se realiza el trabajo. El tiempo ideal se refiere al tiempo necesario para completar una tarea en condiciones ideales, sin interrupciones ni distracciones. Por otro lado, el tiempo real tiene en cuenta las interrupciones, los imprevistos y otros factores que pueden afectar la duración real del trabajo. Es importante tener en cuenta esta distinción para realizar estimaciones más realistas y evitar la frustración o el estrés asociado con metas inalcanzables.
 
 # ENLACES DE INTERES
-[Scrum.org](https://www.scrum.org/):
+[Scrum.org](https://www.scrum.org/)
+
 [Agile Alliance](https://www.agilealliance.org/)
 
 

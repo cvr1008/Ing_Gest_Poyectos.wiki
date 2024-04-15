@@ -40,4 +40,5 @@ La estimación de póquer es un juego de planificación utilizado para estimar e
 
 El Kanban se utiliza para gestionar visualmente un flujo continuo de trabajo, sin dividirlo en sprints. Ayuda a mantener el ritmo de trabajo y permite identificar cuellos de botella y tiempos muertos de manera temprana.
 
-# ENLACES DE INTERES:
+# ENLACES DE INTERÉS
+https://medium.com/grupo-esfera-sa/qu%C3%A9-pr%C3%A1cticas-t%C3%A9cnicas-podemos-habilitar-como-scrum-master-9c2c417332ad

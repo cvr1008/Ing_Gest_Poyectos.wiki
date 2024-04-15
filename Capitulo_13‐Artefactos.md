@@ -44,3 +44,4 @@ La Pila del Sprint delimita el trabajo de cada iteración y proporciona visibili
 La entrega continua de incrementos permite verificar si se está generando valor al presentar partes del producto terminadas y listas para su uso al final de cada sprint, y marca el ritmo de avance del equipo al proporcionar un punto de referencia claro para medir el progreso.
 
 # ENLACES DE INTERÉS
+https://www2.deloitte.com/es/es/pages/technology/articles/artefactos-scrum.html

@@ -42,5 +42,4 @@ Se cuestiona porque en estas industrias, los productos pueden ser abstractos y s
 La ingeniería del software surge como respuesta a la "crisis del software" en 1968, cuando la organización OTAN reconoció la necesidad de aplicar un enfoque sistemático y cuantificable al desarrollo, operación y mantenimiento de sistemas informáticos.
 
 # ENLACES DE INTERÉS
-
-https://sentrio.io/blog/valores-principios-agile-manifiesto-agil/
+https://www.google.com/search?q=gesti%C3%B3n+agil+y+gestion+predictiva&rlz=1C1GCEA_enES883ES883&oq=gesti%C3%B3n+agil+y+gestion+predictiva&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORigATIHCAEQIRigATIHCAIQIRigAdIBCDY3NDlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:05f256a3,vid:BoBDosdCsps,st:0

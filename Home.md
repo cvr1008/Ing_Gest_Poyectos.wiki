@@ -1,6 +1,6 @@
 Somos el equipo de trabajo 101, de la Universidad de Burgos del grado de Ingeniería de la Salud.
 
-Paula Martínez Camarero, Deyanira Escudero Ramos, Andrés Estévez Ubierna, Cristina Velázquez Romano y Víctor Brown Sogorb y nuestros usuarios en GitHub son: pmc1017, der1003, aeu1002, cvr1008,vicBrownS
+Paula Martínez Camarero, Deyanira Escudero Ramos, Andrés Estévez Ubierna, Cristina Velázquez Romano y Víctor Brown Sogorb y nuestros usuarios en GitHub son: pmc1017, der1003, aeu1002, cvr1008, vicBrownS
 
 Como estudiantes vamos a crear de manera colaborativa un Wiki que ayude a comprender la gestión de proyecto ágil y la metodología scrum.
 

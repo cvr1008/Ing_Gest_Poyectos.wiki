@@ -49,4 +49,4 @@ El Scrum Master es responsable de facilitar el proceso de Scrum, garantizando qu
 [Manual de Scrum](https://scrumlevel.com.)
 
 [Valores de Scrum](https://www.scrumio.com/blog/valores-scrum-como-ponerlos-en-practica/#:~:text=La%20gu%C3%ADa%20Scrum%20propone%20cinco,nunca%20deben%20quebrantar%20tales%20valores.)
-https://www.scrumio.com/blog/valores-scrum-como-ponerlos-en-practica/#:~:text=Los%20valores%20Scrum%2C%20por%20tanto,%2C%20foco%2C%20apertura%20y%20respeto.
+

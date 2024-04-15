@@ -50,3 +50,4 @@ Los Desarrolladores son responsables de realizar el incremento del producto en c
 
 El Scrum Master es responsable de garantizar el cumplimiento de las reglas de Scrum, facilitar el proceso ágil, asesorar y formar al Propietario del Producto y a los Desarrolladores, y mejorar continuamente las prácticas ágiles de la organización.
 # ENLACES DE INTERÉS
+https://www.scrum.org/resources/what-is-a-product-owner

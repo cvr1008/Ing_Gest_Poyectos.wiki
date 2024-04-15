@@ -48,3 +48,4 @@ El Incremento es la parte del producto producida al final de cada sprint y está
 **¿Por qué son importantes los artefactos en Scrum?**
 Los artefactos en Scrum son herramientas esenciales para la comunicación, planificación y seguimiento en un proyecto ágil, asegurando que el equipo esté alineado con los objetivos del cliente y pueda entregar valor de manera continua.
 # ENLACES DE INTERÉS
+https://resources.scrumalliance.org/Article/scrum-artifacts

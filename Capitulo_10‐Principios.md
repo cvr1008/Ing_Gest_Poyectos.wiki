@@ -45,7 +45,7 @@ Es importante mantener un ritmo de trabajo sostenible para evitar que el trabajo
 El principio de "personas sobre procesos" implica que la inteligencia colectiva del equipo y su conocimiento tácito son responsables directos de la calidad del producto, destacando la importancia de la colaboración y el trabajo en equipo sobre los procedimientos y procesos estrictos.
 
 # ENLACES DE INTERÉS
-
+https://andaira.es/Formacion/Scrum/Principios-basicos/
 
 
 

@@ -4,7 +4,7 @@ Paula Martínez Camarero, Deyanira Escudero Ramos, Andrés Estévez Ubierna, Cri
 
 Como estudiantes vamos a crear de manera colaborativa un Wiki que ayude a comprender la gestión de proyecto ágil y la metodología scrum.
 
-Nuestras principales fuentes bibliograficas son:
+Nuestras principales fuentes bibliográficas son:
 
 [Scrum Master](https://www.scrummanager.com/files/scrum_master.pdf)
 

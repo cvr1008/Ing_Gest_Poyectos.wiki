@@ -39,3 +39,5 @@ La estimación de póquer es un juego de planificación utilizado para estimar e
 **¿Cuál es la finalidad del Kanban en la gestión ágil de proyectos?**
 
 El Kanban se utiliza para gestionar visualmente un flujo continuo de trabajo, sin dividirlo en sprints. Ayuda a mantener el ritmo de trabajo y permite identificar cuellos de botella y tiempos muertos de manera temprana.
+
+# ENLACES DE INTERES:

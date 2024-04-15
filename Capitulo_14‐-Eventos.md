@@ -41,3 +41,4 @@ La reunión de planificación del sprint en Scrum tiene como objetivo establecer
 La operativa visible es importante en Scrum porque permite que el progreso y los obstáculos sean claramente visibles para todo el equipo, facilitando la identificación temprana de problemas y la toma de decisiones informadas, lo que contribuye a la transparencia y eficacia del proceso de desarrollo.
 
 # ENLACES DE INTERÉS
+https://blog.eclass.com/cuales-son-los-eventos-de-scrum-conocelos-aqui
